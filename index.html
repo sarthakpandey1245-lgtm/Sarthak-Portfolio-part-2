@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak | Cinematic Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cinematic transition -->
+    <div class="page-transition" id="pageTransition" aria-hidden="true">
+        <div class="transition-top"></div>
+        <div class="transition-bottom"></div>
+        <div class="transition-line"></div>
+    </div>
+
+    <!-- Background video -->
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="background1.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+
+    <!-- Fixed header -->
+    <header>
+        <nav class="container">
+            <button class="brand" data-tab="home">SP<span>.</span></button>
+
+            <div class="nav-area">
+                <div class="nav-status"><span></span> ONLINE</div>
+                <ul>
+                    <li><button class="tab active" data-tab="home">Home</button></li>
+                    <li><button class="tab" data-tab="about">About</button></li>
+                    <li><button class="tab" data-tab="skills">Skills</button></li>
+                    <li><button class="tab" data-tab="projects">Projects</button></li>
+                    <li><button class="tab" data-tab="contact">Contact</button></li>
+                </ul>
+            </div>
+
+            <button id="changeBg">Change Background</button>
+        </nav>
+        <div class="header-line"><span id="tabProgress"></span></div>
+    </header>
+
+    <main>
+        <!-- HOME ONLY -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-text">
+                    <p class="small-text">HELLO 👋 I'M</p>
+                    <h1>Sarthak <span>Pandey</span></h1>
+                    <h3>B.Tech CSE Student</h3>
+                    <p class="desc">Learning Full Stack Web Development.</p>
+
+                    <div class="hero-buttons">
+                        <button class="btn nav-button" data-tab="projects">Explore Projects</button>
+                        <button id="soundBtn" class="sound-btn">🔇 Sound Off</button>
+                    </div>
+                </div>
+
+                <div class="hero-orb" id="heroOrb">
+                    <div class="orb-core">
+                       
+                    </div>
+                    <span class="orb-ring ring-one"></span>
+                    <span class="orb-ring ring-two"></span>
+                    <span class="orb-dot dot-one"></span>
+                    <span class="orb-dot dot-two"></span>
+                    <span class="orb-dot dot-three"></span>
+                    <div class="floating-label label-one">HTML</div>
+                    <div class="floating-label label-two">CSS</div>
+                    <div class="floating-label label-three">C++</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT ONLY -->
+        <section id="about" class="page">
+            <div class="page-heading">
+                <span>01 / ABOUT</span>
+                <h2>Behind the <strong>code.</strong></h2>
+            </div>
+
+            <div class="about-layout">
+                <div class="card about-main">
+                    <p>I am Sarthak Pandey, a B.Tech Computer Science and Engineering student at RKGIT College. I enjoy understanding software, exploring new technologies, and strengthening my technical skills through hands-on learning.</p>
+                    <p>With curiosity, consistency, and a problem-solving mindset, I am continuously growing in the field of technology.</p>
+                </div>
+
+                <div class="about-side">
+                    <div class="mini-card"><span>01</span><b>Curiosity</b><small>Always exploring.</small></div>
+                    <div class="mini-card"><span>02</span><b>Practice</b><small>Learning by building.</small></div>
+                    <div class="mini-card"><span>03</span><b>Growth</b><small>Step by step.</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS ONLY -->
+        <section id="skills" class="page">
+            <div class="page-heading">
+                <span>02 / SKILLS</span>
+                <h2>What I am <strong>learning.</strong></h2>
+            </div>
+
+            <div class="grid">
+                <div class="card skill-card"><span>01</span><h3>HTML5</h3><p>Web structure and semantic markup.</p><div class="skill-line"><i style="width:82%"></i></div></div>
+                <div class="card skill-card"><span>02</span><h3>CSS</h3><p>Layouts, responsive design and visual effects.</p><div class="skill-line"><i style="width:76%"></i></div></div>
+                <div class="card skill-card"><span>03</span><h3>Python</h3><p>Programming and project development.</p><div class="skill-line"><i style="width:62%"></i></div></div>
+                <div class="card skill-card"><span>04</span><h3>C++</h3><p>Programming fundamentals and problem solving.</p><div class="skill-line"><i style="width:58%"></i></div></div>
+            </div>
+        </section>
+
+        <!-- PROJECTS ONLY: same two projects, no extra project added -->
+        <section id="projects" class="page">
+            <div class="page-heading">
+                <span>03 / PROJECTS</span>
+                <h2>Things I have <strong>built.</strong></h2>
+            </div>
+
+            <div class="grid project-grid">
+                <a class="project-link" href="https://sarthakpandey1245-lgtm.github.io/Sarthak-Portfolio/?from=github" target="_blank" rel="noopener">
+                    <div class="card project-card">
+                        <span>PROJECT_01</span>
+                        <h3>Portfolio</h3>
+                        <p>Personal portfolio website built with HTML and CSS.</p>
+                        <strong>LAUNCH ↗</strong>
+                    </div>
+                </a>
+
+                <a class="project-link" href="https://github.com/sarthakpandey1245-lgtm/gesture-control-game.git" target="_blank" rel="noopener">
+                    <div class="card project-card">
+                        <span>PROJECT_02</span>
+                        <h3>Gesture-Controlled Driving System</h3>
+                        <p>AI-powered gesture-controlled driving system.</p>
+                        <strong>VIEW SOURCE ↗</strong>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- CONTACT ONLY -->
+        <section class="page" id="contact">
+            <div class="contact-box">
+                <div class="contact-number">04 / CONTACT</div>
+                <h2>Let's connect <span>online.</span></h2>
+                <h3>Want to say hello?</h3>
+                <p class="contact-description">Fill in the form and I will receive your message. You will also get a small thank-you email.</p>
+
+                <form id="visitorForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="visitorName">Your Name</label>
+                        <input id="visitorName" type="text" name="name" placeholder="Your name" required maxlength="80">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="visitorEmail">Your Gmail / Email</label>
+                        <input id="visitorEmail" type="email" name="email" placeholder="you@gmail.com" required maxlength="120">
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="visitorMessage">Message</label>
+                        <textarea id="visitorMessage" name="message" rows="5" placeholder="Write something..." required maxlength="1000"></textarea>
+                    </div>
+
+                    <label class="consent">
+                        <input type="checkbox" name="consent" required>
+                        <span>I agree that my name, email and message can be stored so Sarthak can reply to me.</span>
+                    </label>
+
+                    <!-- Honeypot: normal visitors never see this. -->
+                    <input class="website-field" type="text" name="website" tabindex="-1" autocomplete="off">
+
+                    <button class="send-btn" type="submit">Send Message ↗</button>
+                    <p id="formStatus" class="form-status"></p>
+                </form>
+
+                <div class="contact-socials">
+                    <a href="https://github.com/sarthakpandey1245-lgtm" target="_blank" rel="noopener">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/sarthak-pandey-b50951388/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
